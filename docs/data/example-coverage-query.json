@@ -1,0 +1,62 @@
+{
+  "question": "I come through the garden after dinner. Has anyone checked the flowers then?",
+  "provenance": "Synthetic example to demonstrate the lookup; no public submission or actual agreed survey.",
+  "query": {
+    "place": "Allmende-Kontor",
+    "month": "Jul",
+    "time_window": "18:00–24:00",
+    "clock": "local"
+  },
+  "answer": {
+    "scope": "Selected published studies only",
+    "protocol_target": "08:00–18:00",
+    "time_window_basis": "target",
+    "outside_target": true,
+    "actual_clock_coverage": "unknown",
+    "plain_language": "No listed source verifies a July visit after 18:00 in the community garden.",
+    "cannot_infer": "Whether anything is different there in the evening."
+  },
+  "evidence": [
+    {
+      "evidence_id": "T-Jul-18",
+      "source": "https://www.sciencedirect.com/science/article/pii/S1439179124000434",
+      "page_ref": "pp. 103–105, methods and table 1"
+    },
+    {
+      "evidence_id": "N0",
+      "source": "https://www.sciencedirect.com/science/article/pii/S1439179124000434",
+      "page_ref": "pp. 103–105, methods and table 1"
+    },
+    {
+      "evidence_id": "W13",
+      "source": "https://tempelhofer-feld.berlin.de/documents/521/THF_Monitoring2019_Abschlussbericht.pdf#page=41",
+      "page_ref": "2019 report p. 38 / PDF p. 41, fig. 1 (site 5); 2021 p. 8 names the site",
+      "crosscheck_source": "https://tempelhofer-feld.berlin.de/documents/683/2021_THF_Wildbienen_Schmid-Egger_bEoNTwA.pdf#page=8"
+    },
+    {
+      "evidence_id": "W14",
+      "source": "https://tempelhofer-feld.berlin.de/documents/683/2021_THF_Wildbienen_Schmid-Egger_bEoNTwA.pdf#page=8",
+      "page_ref": "pp. 7–8; p. 26, table 10"
+    },
+    {
+      "evidence_id": "W15",
+      "source": "https://tempelhofer-feld.berlin.de/documents/944/THF_Monitoring_Wildbienen_Schmid-Egger_2025.pdf#page=7",
+      "page_ref": "pp. 6–7; pp. 16–18 for detections"
+    },
+    {
+      "evidence_id": "F2019",
+      "source": "https://tempelhofer-feld.berlin.de/documents/521/THF_Monitoring2019_Abschlussbericht.pdf#page=40",
+      "page_ref": "Report pp. 33–37; area plate PDF p. 40"
+    },
+    {
+      "evidence_id": "F2021",
+      "source": "https://tempelhofer-feld.berlin.de/documents/679/2021_THF_Tagfalter_Kielhorn.pdf#page=13",
+      "page_ref": "PDF pp. 4, 13, 17"
+    },
+    {
+      "evidence_id": "F2025",
+      "source": "https://tempelhofer-feld.berlin.de/documents/942/THF_Monitoring_Tagfalter_Kiehlhorn_2025.pdf#page=17",
+      "page_ref": "PDF pp. 4, 17, 21–22"
+    }
+  ]
+}
