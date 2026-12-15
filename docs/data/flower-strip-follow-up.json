@@ -1,0 +1,26 @@
+{
+  "label": "Published expert recommendation, followed through later sources",
+  "question": "Was the southwest flower strip added to the 2025 wild-bee survey?",
+  "recommended_in": {
+    "year": 2021,
+    "source": "https://tempelhofer-feld.berlin.de/documents/683/2021_THF_Wildbienen_Schmid-Egger_bEoNTwA.pdf#page=30",
+    "page_ref": "p. 30 §8",
+    "summary": "The strip was established in 2021; the authors recommended including it in the next survey."
+  },
+  "later_sources": [
+    {
+      "source": "https://tempelhofer-feld.berlin.de/documents/944/THF_Monitoring_Wildbienen_Schmid-Egger_2025.pdf#page=7",
+      "page_ref": "pp. 6–8"
+    },
+    {
+      "source": "https://tempelhofer-feld.berlin.de/documents/946/260806_THF_Bericht_Monitoring_2025_final.pdf#page=49",
+      "page_ref": "§3.5, fig. 10; PDF p. 49"
+    }
+  ],
+  "result": {
+    "state": "unknown",
+    "evidence_id": "FLOWER25",
+    "reason": "The 2021 report recommended including the newly sown southwest flower strip next time. The 2025 report names four subareas and does not identify that strip; it remains unresolved whether part of a route crossed it.",
+    "next_evidence_needed": "A survey route or confirmation from the survey authors identifying the flower strip. The published recommendation does not show adoption."
+  }
+}
