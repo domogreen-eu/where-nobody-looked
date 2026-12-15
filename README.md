@@ -3,7 +3,7 @@
 
 Public research prototype · v0.1 · built from published reports · not reviewed by survey authors or the garden.
 
-<!-- PAGES-RELEASE-URL -->
+[Open the live coverage map](https://domogreen-eu.github.io/where-nobody-looked/).
 For offline review, download or clone the package and open `docs/index.html` in a browser. The [print PDF](docs/where-nobody-looked-v0.1.pdf) and the [data files](#data-files) are also in the repository. The map compares published evidence from Tempelhofer Feld, Berlin. It shows where and when the selected studies looked. It does not map every survey, establish species absence, assess planning suitability, or collect contributions.
 
 ### Five states
